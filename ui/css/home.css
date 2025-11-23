@@ -1,0 +1,42 @@
+.home-container{
+    background-color: black;
+    height: 100vh;
+}
+.introduction_Container{
+    height: 200px;
+    margin-top: 300px;
+    margin-left: 150px;
+}
+.about_me_heading{
+    color: white;
+}
+.about_me_heading_1{
+    color: yellowgreen;
+    font-style: italic;
+}
+.intro_image_container{
+    margin-top: 145px;
+    margin-left: 300px;
+}
+.profile_pic{
+    height: 450px;
+    border-radius: 50px;
+}
+.social_media_container{
+    width: 250px;
+    margin-left: 150px;
+}
+.button_of_cv{
+    color: white;
+    background-color: rgb(128, 128, 128);
+    margin-left: 35px;
+    height: 45px;
+    width: 200px;
+    border-radius: 10px;
+}
+.soc_icons{
+    margin-top: 15px;
+    font-size: 20px;
+    color: white;
+    margin-left: 40px;
+}
