@@ -14,6 +14,9 @@
     color: yellowgreen;
     font-style: italic;
 }
+.surname{
+    color: orange;
+}
 .intro_image_container{
     margin-top: 145px;
     margin-left: 300px;
@@ -23,6 +26,7 @@
     border-radius: 50px;
 }
 .social_media_container{
+    margin-top: -100px;
     width: 250px;
     margin-left: 150px;
 }
@@ -34,9 +38,36 @@
     width: 200px;
     border-radius: 10px;
 }
+.button_of_cv:hover{
+    background-color: blue;
+}
+.icons_social_conatainer{
+    margin-top: 10px;
+    margin-left: 30px;
+}
 .soc_icons{
-    margin-top: 15px;
-    font-size: 20px;
+    font-size: 25px;
     color: white;
-    margin-left: 40px;
+    margin: 13px;
+}
+.linked_icon:hover{
+    background-color: rgb(10, 102, 194);
+    color: white;
+
+}
+.github_icon:hover{
+      background-color: rgb(36, 41, 46);   /* Dark header */
+    color: white;
+
+}
+.facebook_icon:hover {
+  background-color: rgb(24, 119, 242);
+  color: white;
+}
+
+.twitter_icon:hover {
+    height: 20px;
+    font-size: 20px;
+    background-color: rgb(29, 155, 240);
+    color: white;
 }

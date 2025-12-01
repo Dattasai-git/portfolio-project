@@ -1,18 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/ui/css/about.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Charm&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Delius+Swash+Caps&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=WindSong:wght@500&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
-    <title>Document</title>
-</head>
-<body>
+{% extends "nav_bar.html"%}
+{%block content%}
 <div class="bg_about_me_container">
     <div class="about-me-heading-container">
         <h1 class="about-me-heading"> A<span>BOUT M</span>E</h1>
@@ -31,7 +18,7 @@
             My Technical Skills
         </h1>
         <!-- Skill Set Table-->
-    <div>
+    <div class="table_container">
         <table class="table_for_skillset">
             <thead>
                 <tr>
@@ -80,7 +67,4 @@
     </div>
 </div>
 
-    
-   
-</body>
-</html>
+{% endblock %}

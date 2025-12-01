@@ -1,0 +1,40 @@
+.Bg-container-of-contact-me{
+    background-color: pink;
+    height: 100vh;
+
+}
+.contact-me-heading-container{
+    padding-top: 250px;
+    padding-left: 130px;
+}
+.inputs-container{
+    padding-top: 170px;
+    padding-left: 250px;
+    gap: 10px;
+}
+.input-row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.input-row label {
+    width: 120px;
+    font-size: 18px;
+    font-weight: 600;
+}
+.input_boxes{
+    justify-content: center;
+    height: 40px;
+    width: 550px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+}
+.message_input{
+    text-align: top;
+    justify-content: top;
+    height: 150px;
+}
+.contact-me-button{
+    margin-top: 10px;
+    margin-left: 660px;
+}

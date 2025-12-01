@@ -1,12 +1,31 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact ME</title>
-    <link rel="stylesheet" href="/ui/css/contact.css">
-</head>
-<body>
-    
-</body>
-</html>
+{%extends "nav_bar.html"%}
+{%block content%}
+    <div class="Bg-container-of-contact-me">
+        <div class="d-flex">
+         <div class="contact-me-heading-container">
+            <h2> How can i help you </h2>
+        </div>
+        <div class="inputs-container d-flex flex-column">
+            <div class="input-row">
+                <label for=""> Name </label>
+                <input type="text" placeholder="What is your name?" class="input_boxes" id="name_of_input">
+            </div>
+            <div class="input-row">
+                <label for=""> Email ID </label>
+                <input type="text" placeholder="what is your email id" class="input_boxes" id="email_of_input">
+            </div>
+            <div class="input-row">
+                <label for=""> Number </label>
+                <input type="text" placeholder="+1" class="input_boxes" id="number_of_user">
+            </div>
+            <div class="input-row">
+                <label for="">Message </label>
+                <input type="text" placeholder="What is the Message"  class="input_boxes message_input" id="user_of_message">
+            </div>
+        </div>                
+        </div>
+        <div class="contact-me-button">
+            <button onclick="submit_information()"> submit</button>
+        </div>
+    </div>
+{% endblock %}

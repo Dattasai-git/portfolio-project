@@ -1,0 +1,73 @@
+.bg-container-for-experience{
+    background-color: black;
+    height: 100vh;
+}
+.experience-container{
+    padding-top: 170px;
+    gap: 10px;
+}
+.about-experience-container{
+    margin-left: 70px;
+    margin-right: 40px;
+    border: 1px solid white;
+    height: 370px;
+    width: 350px;
+    border-radius: 20px;
+}
+.Citizens-logo {
+    background-color: #00965E;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px; 
+    text-align: center;
+    color: white;
+    font-size: 35px;
+ 
+}
+
+.Charles-logo{
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-color:  #00A0DF;
+    font-family: "Garamond", "Georgia", serif;
+    text-align: center;
+    font-style: italic;
+    font-size: 35px;
+    font-weight: 400;
+    color: white;
+
+}
+
+.Techmojo-logo{
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    text-align: center;
+    font-size: 35px;
+    background-color: #3f71ef;
+    font-family: "Poppins", "Montserrat", "Roboto", sans-serif;
+    color: white;
+}
+.experience_dates{
+    color: gold;
+    text-align: center;
+    font-style: italic;
+    font-family: cursive;
+}
+.experience_role{
+    color: whitesmoke;
+    text-align: center;
+}
+.experience_Responsibilities{
+    margin-top: 15px;
+    color: orchid;
+    padding-left: 15px;
+}
+.know_more_about_experience{
+    padding-top: 10px;
+    color: orange;
+    font-size: 17px;
+    text-align: center;
+}
+.know_more_about_experience_container{
+    margin-top: 45px;
+    border-top: 1px solid white;
+}

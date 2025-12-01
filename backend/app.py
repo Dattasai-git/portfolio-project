@@ -1,14 +1,27 @@
-from flask import Flask, template_rendered, render_template
+from flask import Flask, render_template
+import os
+
+
 
 app = Flask(__name__,
-           template_folder="/ui/html/",
-           static_folder="/ui/static/"
-)
+            template_folder="E:/Projects/Portfolio/ui/html",
+            static_folder="E:/Projects/Portfolio/ui",)
 
-@app.get("/")
-def home_page():
-    return render_template("nav_bar.html")
+@app.route("/")
+def home():
+    return render_template("home.html")
 
+@app.route("/about")
+def about():
+    return render_template("about.html")
+
+@app.route("/experience")
+def experience():
+    return render_template("experience.html")
+
+@app.route("/contact")
+def contact():
+    return render_template("contact.html")
 
 if __name__ == "__main__":
     app.run(debug=True)
