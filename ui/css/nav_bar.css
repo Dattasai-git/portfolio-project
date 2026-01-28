@@ -6,9 +6,10 @@
   font-size: 36px;
   font-weight: 700;
   background: linear-gradient(45deg, #f5c542, #d4af37);
-    -webkit-background-clip: text;
+  -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   letter-spacing: 1.5px;
+  text-decoration: none;
 }
 .nav-log:hover{
     color: white;

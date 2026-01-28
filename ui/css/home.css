@@ -1,73 +1,495 @@
-.home-container{
-    background-color: black;
-    height: 100vh;
-}
-.introduction_Container{
-    height: 200px;
-    margin-top: 300px;
-    margin-left: 150px;
-}
-.about_me_heading{
-    color: white;
-}
-.about_me_heading_1{
-    color: yellowgreen;
-    font-style: italic;
-}
-.surname{
-    color: orange;
-}
-.intro_image_container{
-    margin-top: 145px;
-    margin-left: 300px;
-}
-.profile_pic{
-    height: 450px;
-    border-radius: 50px;
-}
-.social_media_container{
-    margin-top: -100px;
-    width: 250px;
-    margin-left: 150px;
-}
-.button_of_cv{
-    color: white;
-    background-color: rgb(128, 128, 128);
-    margin-left: 35px;
-    height: 45px;
-    width: 200px;
-    border-radius: 10px;
-}
-.button_of_cv:hover{
-    background-color: blue;
-}
-.icons_social_conatainer{
-    margin-top: 10px;
-    margin-left: 30px;
-}
-.soc_icons{
-    font-size: 25px;
-    color: white;
-    margin: 13px;
-}
-.linked_icon:hover{
-    background-color: rgb(10, 102, 194);
-    color: white;
+/*Mobile*/
+@media (max-width:576px) {
+     .bg_home-container{
+        background-color:rgb(9, 6, 6);
+        height: 100vh;
+    }
+    .home-container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: 100%;
+    }
+    .display_container{
+        display: contents; 
+        width: 100%;
+        justify-content: center;
+    }
+    .introduction_Container{
+        order: 1;
+        height: auto;
+        padding-top: 40px;
+        padding-left: 20px;    
+    }
+    .about_me_heading{
+        flex-grow: 0;
+        flex-shrink: 0;
+        color: white;
+    }
+    .about_me_heading_1{
+        margin-left: 40px;
+        color: yellowgreen;
+        
+    }
+    .about_me_role{
+        margin-left: 40px;
+    }
+    .surname{
+        color: orange;
+        font-style: italic;
+    }
+    .intro_image_container{
+        margin-top: 20px;
+        order: 2;                   
+    }
+    .profile_pic{
+        padding: 10px;
+        flex-grow: 0;
+        height: 350px;
+        width: 350px;
+        border-radius: 50px;
+    }
+    .social_media_container{
+        margin-top: 30px;
+        order: 3;
+        width: 250px;
+    }
+    .button_of_cv{
+        color: white;
+        background-color: rgb(128, 128, 128);
+        margin-top: 10px;
+        margin-left: 30px;
+        height: 50px;
+        min-width: 150px;
+        max-width: auto;
+        border-radius: 10px;
+    }
+    .button_of_cv:hover{
+        background-color: blue;
+    }
+    .icons_social_conatainer{
+        margin-bottom: 20px;
+        margin-top: 20px;
+        width: 200px;
+        margin-left: 25px;
+        display: flex;
+        gap: 25px;    
+    }
+    .soc_icons{
+        font-size: 30px;
+        color: white;
+    }
+    .linked_icon:hover{
+        text-align: center;
+        background-color: rgb(10, 102, 194);
+        height: 50px;
+        width: 80px;
+        font-size: 25px;
+        padding: 10px;
+        color: white;
+        border-radius: 40px;
+    }
+    .github_icon:hover{
+        background-color: rgb(36, 41, 46);   /* Dark header */
+        color: white;
+        height: 50px;
+        width: 80px;
+        font-size: 25px;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        border-radius: 40px;
+    }
+    .facebook_icon:hover {
+        background-color: rgb(24, 119, 242);
+        color: white;
+        height: 50px;
+        width: 80px;
+        font-size: 25px;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        border-radius: 40px;
+    }
+
+    .twitter_icon:hover {
+        background-color: rgb(29, 155, 240);
+        color: white;
+        height: 50px;
+        padding: 10px;
+        width: 80px;
+        font-size: 25px;
+        text-align: center;
+        border-radius: 40px;
+    }
+
 
 }
-.github_icon:hover{
-      background-color: rgb(36, 41, 46);   /* Dark header */
-    color: white;
+@media (min-width:577px) and (max-width:768px) {
+    .bg_home-container{
+        background-color:rgb(9, 6, 6);
+        height: 100vh;
+    }
+    .home-container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        height: 100%;
+    }
+    .display_container{
+
+      
+    }
+    .introduction_Container{
+        margin-top: 130px;
+        padding-top: 40px;
+        padding-left: 20px;    
+    }
+    .about_me_heading{
+        color: white;
+    }
+    .about_me_heading_1{
+        margin-left: 10px;
+        color: white;
+    }
+    .about_me_role{
+        margin-left: 10px;
+    }
+    .surname{
+        color: orange;
+        font-style: italic;
+    }
+    .intro_image_container{
+        margin-top: 70px;
+        height: 390px;
+    }
+    .profile_pic{
+        padding: 10px;
+        height: 380px;
+        width: 340px;
+        border-radius: 50px;
+    }
+    .social_media_container{
+        position: absolute;
+        left: 20%;
+        bottom: 40px;
+        margin-top: 80px;
+        margin-left: 100px;
+    }
+    .button_of_cv{
+        color: white;
+        background-color: rgb(128, 128, 128);
+        margin-top: 10px;
+        margin-left: 30px;
+        height: 50px;
+        min-width: 150px;
+        max-width: auto;
+        border-radius: 10px;
+    }
+    .button_of_cv:hover{
+        background-color: blue;
+    }
+    .icons_social_conatainer{
+        margin-bottom: 10px;
+        margin-top: 10px;
+        width: 200px;
+        margin-left: 25px;
+        display: flex;
+        gap: 25px;    
+    }
+    .soc_icons{
+        font-size: 30px;
+        color: white;
+    }
+    .linked_icon:hover{
+        background-color: rgb(10, 102, 194);
+        height: 50px;
+        width: 80px;
+        font-size: 25px;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        border-radius: 40px;
+    }
+    .github_icon:hover{
+        background-color: rgb(36, 41, 46);   /* Dark header */
+        height: 50px;
+        width: 80px;
+        font-size: 25px;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        border-radius: 40px;
+    }
+    .facebook_icon:hover {
+        background-color: rgb(24, 119, 242);
+        height: 50px;
+        width: 80px;
+        font-size: 25px;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        border-radius: 40px;
+    }
+
+    .twitter_icon:hover {
+        background-color: rgb(29, 155, 240);
+        color: white;
+        height: 50px;
+        width: 80px;
+        padding: 10px;
+        text-align: center;
+        font-size: 25px;
+        border-radius: 40px;
+
+    }
+
 
 }
-.facebook_icon:hover {
-  background-color: rgb(24, 119, 242);
-  color: white;
-}
+@media (min-width:769px) and (max-width: 992px) {
+  .bg_home-container{
+        background-color:rgb(9, 6, 6);
+        height: 100vh;
+    }
+    .home-container{
+        display: flex; 
+    }
+    .display_container{
+    }
+    .introduction_Container{
+        margin-top: 40px;
+        padding-top: 180px;
+        padding-left: 40px;
+        height: 550px;
+        
+    }
+    .about_me_heading{
+        flex-grow: 0;
+        flex-shrink: 0;
+        color: white;
+    }
+    .about_me_heading_1{
+        margin-left: 30px;
+        color: white;
+    }
+    .about_me_role{
+        margin-left: 35px;
+    }
+    .surname{
+        color: orange;
+    }
+    .intro_image_container{
+        width: 50%;
+        margin-top: 40px;
+        margin-left: 10px;   
+    }
+    .profile_pic{
+        padding: 10px;
+        margin-left: 20px;
+        flex-grow: 1;
+        height: 450px;
+        width: 350px;
+        border-radius: 50px;
+    }
+    .social_media_container{
+        position: absolute;
+        width: 250px;
+        margin-top: -100px;
+        margin-left: 350px;
+        flex-grow: 0;
+        flex-shrink: 0;
+    }
+    .button_of_cv{
+        color: white;
+        background-color: rgb(128, 128, 128);
+        margin-top: 10px;
+        margin-left: 10px;
+        height: 50px;
+        min-width: 150px;
+        max-width: auto;
+        border-radius: 10px;
+    }
+    .button_of_cv:hover{
+        background-color: blue;
+    }
+    .icons_social_conatainer{
+        margin-bottom: 10px;
+        margin-top: 10px;
+        width: 200px;
+        margin-left: 25px;
+        display: flex;
+        gap: 25px;    
+    }
+    .soc_icons{
+        font-size: 30px;
+        color: white;
+    }
+     .linked_icon:hover{
+        background-color: rgb(10, 102, 194);
+        height: 50px;
+        width: 80px;
+        font-size: 25px;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        border-radius: 40px;
+    }
+    .github_icon:hover{
+        background-color: rgb(36, 41, 46);   /* Dark header */
+        height: 50px;
+        width: 80px;
+        font-size: 25px;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        border-radius: 40px;
+    }
+    .facebook_icon:hover {
+        background-color: rgb(24, 119, 242);
+        height: 50px;
+        width: 80px;
+        font-size: 25px;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        border-radius: 40px;
+    }
 
-.twitter_icon:hover {
-    height: 20px;
-    font-size: 20px;
-    background-color: rgb(29, 155, 240);
-    color: white;
+    .twitter_icon:hover {
+        background-color: rgb(29, 155, 240);
+        color: white;
+        height: 50px;
+        width: 80px;
+        padding: 10px;
+        text-align: center;
+        font-size: 25px;
+        border-radius: 40px;
+
+  
+    }
+}
+@media(min-width:993px) and (max-width:1800px){
+    .bg_home-container{
+        background-color:rgb(9, 6, 6);
+        height: 100vh;
+    }
+    .home-container{
+        display: flex;
+    }
+    .display_container{
+       width: 50%;
+    }
+    .introduction_Container{
+        margin-top: 40px;
+        padding-top: 180px;
+        padding-left: 100px;
+        height: 550px;
+        
+    }
+    .about_me_heading{
+        flex-grow: 0;
+        flex-shrink: 0;
+        color: white;
+    }
+    .about_me_heading_1{
+        margin-left: 30px;
+        color: white;
+    }
+    .about_me_role{
+        margin-left: 35px;
+    }
+    .surname{
+        color: orange;
+    }
+    .intro_image_container{
+        text-align: center;
+        width: 50%;
+        margin-top: 40px;
+        margin-left: 10px;   
+    }
+    .profile_pic{
+        padding: 10px;
+        margin-left: 20px;
+        flex-grow: 1;
+        height: 500px;
+        width: 400px;
+        border-radius: 50px;
+    }
+    .social_media_container{
+        width: 50%;
+        position: absolute;
+        text-align: center;
+        width: 250px;
+        flex-grow: 3;
+        margin-top: -100px;
+        margin-left: 550px;
+        flex-shrink: 3;
+    }
+    .button_of_cv{
+        color: white;
+        background-color: rgb(128, 128, 128);
+        margin-top: 10px;
+        margin-left: 10px;
+        height: 50px;
+        min-width: 150px;
+        max-width: auto;
+        border-radius: 10px;
+    }
+    .button_of_cv:hover{
+        background-color: blue;
+    }
+    .icons_social_conatainer{
+        margin-bottom: 10px;
+        margin-top: 10px;
+        width: 200px;
+        margin-left: 25px;
+        display: flex;
+        gap: 25px;    
+    }
+    .soc_icons{
+        font-size: 30px;
+        color: white;
+    }
+     .linked_icon:hover{
+        background-color: rgb(10, 102, 194);
+        height: 50px;
+        width: 80px;
+        font-size: 25px;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        border-radius: 40px;
+    }
+    .github_icon:hover{
+        background-color: rgb(36, 41, 46);   /* Dark header */
+        height: 50px;
+        width: 80px;
+        font-size: 25px;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        border-radius: 40px;
+    }
+    .facebook_icon:hover {
+        background-color: rgb(24, 119, 242);
+        height: 50px;
+        width: 80px;
+        font-size: 25px;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        border-radius: 40px;
+    }
+
+    .twitter_icon:hover {
+        background-color: rgb(29, 155, 240);
+        color: white;
+        height: 50px;
+        width: 80px;
+        padding: 10px;
+        text-align: center;
+        font-size: 25px;
+        border-radius: 40px;
+
+  
+    }
 }

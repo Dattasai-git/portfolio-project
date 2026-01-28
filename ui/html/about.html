@@ -1,24 +1,23 @@
 {% extends "nav_bar.html"%}
 {%block content%}
 <div class="bg_about_me_container">
-    <div class="about-me-heading-container">
-        <h1 class="about-me-heading"> A<span>BOUT M</span>E</h1>
+    <div class="about-me-image-container">
+        <img src="{{url_for('static', filename='images/profiles/profile_2.png')}}" class="about-me-image" alt="">
     </div>
      <div class="about-my-experience-container">
         <h3 class="about-my-experience">
-            => I’m a Python full-stack developer with over 7 years of experience in building end-to-end applications. 
-            <br>=> My expertise spans backend development (Django, Flask, FastAPI).
-            <br>Frontend frameworks, databases (MySQL, PostgreSQL), and cloud platforms like AWS, Azure, and GCP. 
-            <br>=> I also work with CI/CD, Docker, Kubernetes, and Git-based workflows.
-            <br> =>I enjoy solving complex problems, creating responsive UI experiences, and developing scalable systems that deliver real impact. 
-            <br> =>My goal is to build applications that are fast, reliable, and enjoyable to use.
+            Hi, I’m Datta Sai Chidiga, a passionate Python Full-Stack Developer with a strong interest in building responsive, user-friendly, and scalable web applications. 
+            I enjoy turning ideas into real-world applications using clean and efficient code. 
+            I am highly motivated to learn new technologies and continuously improve my development skills.
+        </h3>
+        <h3 class="about-my-experience">
+            I completed my graduation in Information System's from Indiana Institute Of Technology in 2024. During my studies, I developed a strong foundation in programming, web development, and software engineering concepts.
         </h3>
     </div>
+     <div class="technical_skils_heading_container"> 
         <h1 class="Technical_skils_heading">
             My Technical Skills
         </h1>
-        <!-- Skill Set Table-->
-    <div class="table_container">
         <table class="table_for_skillset">
             <thead>
                 <tr>
@@ -64,7 +63,7 @@
                 </tr>
             </tbody>
         </table>
-    </div>
+ 
 </div>
 
 {% endblock %}

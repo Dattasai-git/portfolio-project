@@ -2,30 +2,29 @@
 {% block title %}Home Page{% endblock %}
 
 {% block content %}
-    <div class="home-container ">
-        <div class="d-flex">
-            <div class="introduction_Container">
-                <h2 class="about_me_heading"> Hai There ! </h2>
-                <h1 class="about_me_heading about_me_heading_1"> I'm Datta Sai <span class="surname"> Chidiga</span></h1>
-                <h2 class="about_me_heading"> I am Python & Web Developer</h2>
-            </div>
+    <div class="bg_home-container ">
+        <div class="home-container">
+          <div class="display_container">
+              <div class="introduction_Container">
+                  <h2 class="about_me_heading"> Hai There ! </h2>
+                  <h1 class="about_me_heading about_me_heading_1"> I'm Datta Sai <span class="surname"> Chidiga</span></h1>
+                  <h2 class="about_me_heading about_me_role"> I am Python & Web Developer</h2>
+              </div>
+              <div class="social_media_container">
+                  <div class="button_cv_conatiner">
+                    <button class="button_of_cv" onclick="download_resume()"> <i class="fa-solid fa-download"></i> Download CV </button>
+                  </div>
+                  <div class="icons_social_conatainer">
+                    <i class="fa-brands fa-linkedin-in soc_icons linked_icon" onclick="linkedin()"></i>
+                    <i class="fa-brands fa-github soc_icons github_icon" onclick="github_()"></i>
+                    <i class="fa-brands fa-facebook-f soc_icons facebook_icon" onclick="facebook_()"></i>
+                    <i class="fa-brands fa-twitter soc_icons twitter_icon"></i>
+                  </div>
+              </div>
+          </div>
             <div class="intro_image_container">
-                <img src="{{url_for('static', filename='images/profiles/Profile_pic1.png')}}" class="profile_pic" alt="">
+                <img src="{{url_for('static', filename='images/profiles/profile_1.png')}}" class="profile_pic" alt="">
             </div>
         </div>
-  <!-- Download and Soc Medi-->
-    <div class="d-flex flex-column social_media_container">
-      <div class="button_cv_conatiner">
-        <button class="button_of_cv" onclick="download_resume()"> <i class="fa-solid fa-download"></i> Download CV </button>
-      </div>
-      <div class="icons_social_conatainer">
-        <i class="fa-brands fa-linkedin-in soc_icons linked_icon" onclick="linkedin()"></i>
-        <i class="fa-brands fa-github soc_icons github_icon" onclick="github_()"></i>
-        <i class="fa-brands fa-facebook-f soc_icons facebook_icon" onclick="facebook_()"></i>
-        <i class="fa-brands fa-twitter soc_icons twitter_icon"></i>
-        </div>
-      </div>  
     </div>
-</div>
-</div>
 {% endblock %}
